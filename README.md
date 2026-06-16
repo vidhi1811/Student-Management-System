@@ -1,5 +1,7 @@
 # Student Management System
 
+Linkedin Post link : https://www.linkedin.com/posts/vidhi-kothari-4812752a8_github-vidhi1811student-management-system-share-7472666390525698048-5kwv/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEoT82EBUBeHeUYw1cYvdjl1zs0fRQqzMuw
+
 A Python command-line application to manage student records.
 
 ## Features
